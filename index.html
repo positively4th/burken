@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Burken – fotbollsstatistik för Superettan</title>
+<style>
+  body { font-family: Georgia, "Times New Roman", serif; max-width: 42rem; margin: 3rem auto; padding: 0 1.2rem; line-height: 1.6; color: #222; background: #fdfdfb; }
+  h1 { font-size: 2.2rem; margin-bottom: .2rem; }
+  .sub { color: #666; margin-top: 0; }
+  li { margin-bottom: 1rem; }
+  a { color: #0b5a2a; }
+  .meta { color: #666; font-size: .9rem; }
+  footer { margin-top: 3rem; color: #777; font-size: .85rem; border-top: 1px solid #ddd; padding-top: 1rem; }
+  @media (prefers-color-scheme: dark) { body { background: #161616; color: #ddd; } a { color: #7fd39b; } .sub, .meta, footer { color: #999; } }
+</style>
+</head>
+<body>
+<h1>Burken</h1>
+<p class="sub">Statistik och modeller för Superettan, 2019–2021</p>
+
+<p>Burken var en blogg där jag analyserade Superettan, oftast med GAIS i fokus, utifrån matchdata från Wyscout. Datan importerades och bearbetades i Python, och modellerna var bland annat bayesianska. Matchinförandena genererades automatiskt av ett skript. Bloggen är nedlagd, men här finns ett urval av rapporterna.</p>
+
+<ul>
+  <li><a href="rapporter/xg-faktorer-superettan-2019.html">xG-faktorer i Superettan 2019</a><br>
+    <span class="meta">Juli 2020. En modell som skiljer avslutarens och målvaktens skicklighet från slumpen.</span></li>
+  <li><a href="rapporter/boskoeffekten.html">Boskoeffekten</a><br>
+    <span class="meta">Juli 2019. Varför gjorde GAIS systematiskt färre mål än förväntat under Bosko Orović?</span>
+    (Bygger på <a href="rapporter/bosko-vs-westman.html">Bosko vs Westman</a>, juni 2019.)</li>
+  <li><a href="rapporter/infor-gais-vasteras-2020-09-21.html">Inför GAIS – Västerås SK 2020-09-21</a><br>
+    <span class="meta">September 2020. En automatiskt genererad matchinför med lag- och spelarstatistik. Stor fil (11 MB).</span></li>
+</ul>
+
+<footer>Klas Sandén · <a href="https://github.com/positively4th">github.com/positively4th</a> · Grunddata från <a href="https://wyscout.com/">Wyscout</a>.</footer>
+</body>
+</html>
